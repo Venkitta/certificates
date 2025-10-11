@@ -15,7 +15,7 @@ Each certificate reflects my dedication to continuous learning and growth across
 ### 2. Intro to AI Engineering — *Scrimba*
 - **Description:** Certified for foundational learning in artificial intelligence engineering.
 - **Skills Covered:** AI Fundamentals · API Key Management (Polygon & OpenAI) · OpenAI API Calls · Prompt Engineering · AI App Integration · Tokens & Temperature Tuning · Few-Shot Learning
-- **Certificate:** [View Certificate](./IntroToAI_Scrimba.pdf)
+- **Certificate:** [View Certificate](./IntroToAI_Scrimba.jpg)
 
 ---
 
